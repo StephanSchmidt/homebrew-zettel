@@ -34,5 +34,8 @@ zettel login https://deineinkaufszettel.de
 `zettel mcp` ist ein MCP-Server auf stdin/stdout. In Claude Code zum Beispiel:
 
 ```sh
-claude mcp add zettel -- zettel mcp
+claude mcp add einkaufszettel -- zettel mcp
 ```
+
+Codex, Claude Desktop und eine Anleitung, der ein Agent Schritt für Schritt
+folgen kann: [deineinkaufszettel.de/installieren](https://deineinkaufszettel.de/installieren).
